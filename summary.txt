@@ -1,0 +1,79 @@
+Summary for /Users/carlos/Downloads/cdisc-2.2.9.jar
+Decompiled with CFR 0.152
+
+
+dev.valkdz.cdisc.feature.karaoke.PcmDigest
+----------------------------
+
+read(dev.valkdz.cdisc.audio.player.AudioTrack long long )
+  Unable to fully structure code
+
+
+dev.valkdz.cdisc.jukebox.queue.QueueStore
+----------------------------
+
+decode(byte[] )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 4 blocks at once
+
+
+dev.valkdz.cdisc.util.ProxyCheck
+----------------------------
+
+check(java.lang.String int java.lang.String java.lang.String java.util.logging.Logger java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 5 blocks at once
+
+
+org.mozilla.javascript.Interpreter
+----------------------------
+
+doCompare(org.mozilla.javascript.Interpreter$CallFrame int java.lang.Object[] double[] int )
+  Unable to fully structure code
+
+
+org.mozilla.javascript.JavaMembers_jdk11
+----------------------------
+
+findAccessibleMethod(java.lang.reflect.Method )
+  Unable to fully structure code
+
+
+org.mozilla.javascript.commonjs.module.provider.CachingModuleScriptProviderBase
+----------------------------
+
+getModuleScript(org.mozilla.javascript.Context java.lang.String java.net.URI java.net.URI org.mozilla.javascript.Scriptable )
+  Loose catch block
+
+
+org.mozilla.javascript.regexp.NativeRegExp
+----------------------------
+
+executeREBytecode(org.mozilla.javascript.regexp.REGlobalData java.lang.String int )
+  Unable to fully structure code
+
+
+org.mozilla.javascript.tools.debugger.Dim
+----------------------------
+
+interrupted(org.mozilla.javascript.Context org.mozilla.javascript.tools.debugger.Dim$StackFrame java.lang.Throwable )
+  Unable to fully structure code
+
+
+org.mozilla.javascript.tools.debugger.VariableModel
+----------------------------
+
+getValueAt(java.lang.Object int )
+  Unable to fully structure code
+
+
+org.mozilla.javascript.tools.shell.Global
+----------------------------
+
+pipe(boolean java.io.InputStream java.io.OutputStream )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 11[UNCONDITIONALDOLOOP]
+
+
+org.mozilla.javascript.xmlimpl.XmlProcessor
+----------------------------
+
+toXml(java.lang.String java.lang.String )
+  Loose catch block
